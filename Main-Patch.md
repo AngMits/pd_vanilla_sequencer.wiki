@@ -61,3 +61,17 @@ Please use with caution during a performance/demo/rehearsal, as it can render th
 
 This button will prompt the user to save the contents to a new text file. It has been implemented to allow each user to create command sections during the testing/use of this sequencer, or the development of new command sections for modified versions.
 </details>
+
+<details open>
+<summary><b>The &quot;Event&quot; display</b></sumary>
+
+This displays the current state of the sequencer. **Event 0** is the very beginning of the sequence.
+
+When the sequence ends, this display will flash 3 times in red colour, and display **--End-**.
+</details>
+
+### Outliers
+- There is a short **receive** _r for short_ that demonstrates the use of the sequencer with some _out-of-the-box_ commands.
+- There is a switch that leads to a message box with the content: `pd dsp $1`. This switch will turn the audio engine of PD Vanilla on/off. More information about that can be found in the help file of message boxes in PD.
+- There are two buttons that are converted to symbols and routed to a `pd $1-properties` message. This will open the audio and midi properties of PD respectively.
+- These outliers have no connection to the sequencer. They were placed there during tests, and they were left inside the sequencer, in case a user needs quick access to the audio engine, or the PD settings.
