@@ -96,9 +96,10 @@ The main controls, with short explanations, are:
   The &quot;Event&quot; display
   </b>
  </summary>
+ 
  This displays the current state of the sequencer. **Event 0** is the very beginning of the sequence.
  <br>
- When the sequence ends, this display will flash 3 times in red colour, and display **--End-**.
+ When the sequence ends, this display will flash 3 times in red colour, and display **--End--**.
 </details>
 
 ### Outliers
