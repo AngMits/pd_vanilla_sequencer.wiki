@@ -11,4 +11,4 @@ Each item of the sequencer will reside within a different page. Although referen
 
 [[See how the main patch works|Main-Patch]]
 
-[[See how the presenter works|Presenter]]
+[[See how the presenter works|The-"Presenter"]]
